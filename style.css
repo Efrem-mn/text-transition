@@ -1,0 +1,71 @@
+body{
+   background-image: url(1\ bpBkucEgn.png);
+   .head{
+color: rgb(15, 15, 15);
+background-color: azure;
+}
+*{
+   margin: 0;
+   padding: 0;
+   font-family: Arial, Helvetica, sans-serif;
+   box-sizing: border-box;
+}
+.hero{
+   width: 100%;
+   height: 100vh;
+   background-image: -moz-linear-gradientrgb(0,0,0,0,6),rgb(0,0,0,0,6), url(../3/1\ bpBkucEgn.png)
+   background-size: cover;
+   background-position: center;
+   position: relative;
+}
+
+nav{
+   position: absolute;
+   top: 0;
+   left: 0;
+   width: 100%;
+   padding: 15px 6px;
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+}
+nav ul li{
+   display: inline-block;
+   list-style: none;
+   margin: 5px 25px;
+   color: red;
+}
+nav ul li a{
+   text-decoration: none;
+   color: #fff;
+}
+.title{
+   position: absolute;
+   top: 50%;
+   left: 50%;
+   transform: translate(-50%,-50%);
+   color: rgb(13, 127, 226);
+   font-size: 160px;
+   /*-webkit-text-stroke: 1px #fff;*/
+   color: transparent;
+   background-image: linear-gradient(#fff, #fff);
+   background-repeat: no-repeat;
+   -webkit-background-clip: text;
+   background-position: -750px 0;
+   animation: backcolor 5s linear infinite alternate;
+   @keyframes backcolor {
+   100%{
+      background-position: 0px 0;
+   }
+}s
+}
+}
+@keyframes backcolor {
+   100%{
+      background-position: 0px 0;
+   }
+}
+.abb{ color: blanchedalmond;
+   background-color: rgb(59, 27, 27);
+   background-position: left;
+}
